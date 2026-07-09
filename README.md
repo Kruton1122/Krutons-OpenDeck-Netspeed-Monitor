@@ -1,6 +1,6 @@
 # Krutons Net Speed
 
-Live network upload and download speed monitor for [OpenDeck](https://github.com/nekename/OpenDeck). Shows current speeds with auto-scaling units, colour-coded arrows, and a scrolling bar graph of the last 20 seconds — all rendered in pure JavaScript.
+Live network upload and download speed monitor for [OpenDeck](https://github.com/nekename/OpenDeck). Shows current speeds with auto-scaling units, color-coded arrows, and a scrolling bar graph of the last 20 seconds — all rendered in pure JavaScript.
 
 ![Net Speed](preview/netspeed.png)
 
@@ -10,7 +10,7 @@ Live network upload and download speed monitor for [OpenDeck](https://github.com
 
 - **Live download and upload speeds** — updates every 2 seconds
 - **Auto-scaling units** — automatically switches between B/s, KB/s, MB/s, and GB/s as your speed changes
-- **Colour-coded** — download and upload each have their own independently configurable colour
+- **Color-coded** — download and upload each have their own independently configurable color
 - **Scrolling history graph** — the bottom strip shows the last 20 samples for both download (solid) and upload (overlaid, semi-transparent) so you can see traffic patterns at a glance
 - **Pure JS rendering** — no native binaries, no canvas module
 
@@ -45,16 +45,16 @@ Live network upload and download speed monitor for [OpenDeck](https://github.com
 
 ---
 
-## Customisation
+## Customization
 
 Click the placed button to open its settings panel:
 
 | Setting | Description |
 |---------|-------------|
-| **Download Colour** | Colour of the down arrow, unit label, and download bars in the graph. Default: teal `#00ffcc`. |
-| **Upload Colour** | Colour of the up arrow, unit label, and upload bars in the graph. Default: orange `#ff9500`. |
+| **Download Color** | Color of the down arrow, unit label, and download bars in the graph. Default: teal `#00ffcc`. |
+| **Upload Color** | Color of the up arrow, unit label, and upload bars in the graph. Default: orange `#ff9500`. |
 
-A **Reset to defaults** button restores both colours.
+A **Reset to defaults** button restores both colors.
 
 ---
 
@@ -83,7 +83,7 @@ com.kruton.netspeed.sdPlugin/
 │   ├── plugin-icon.png
 │   └── action-icon.png
 ├── propertyinspector/
-│   └── index.html            # Settings panel (colour pickers)
+│   └── index.html            # Settings panel (color pickers)
 └── node_modules/
     ├── ws/                   # WebSocket client
     └── systeminformation/    # Network stats
